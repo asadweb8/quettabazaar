@@ -1,0 +1,98 @@
+export enum UserRole {
+  CUSTOMER = 'CUSTOMER',
+  MERCHANT = 'MERCHANT',
+  RIDER = 'RIDER',
+  ADMIN = 'ADMIN',
+  SUPER_ADMIN = 'SUPER_ADMIN'
+}
+
+export enum MerchantStatus {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED',
+  SUSPENDED = 'SUSPENDED'
+}
+
+export enum RiderVerification {
+  PENDING = 'PENDING',
+  VERIFIED = 'VERIFIED',
+  REJECTED = 'REJECTED'
+}
+
+export enum ProductApproval {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED'
+}
+
+export enum OrderStatus {
+  PENDING = 'PENDING',
+  CONFIRMED = 'CONFIRMED',
+  PARTIALLY_FULFILLED = 'PARTIALLY_FULFILLED',
+  FULFILLED = 'FULFILLED',
+  DELIVERED = 'DELIVERED',
+  CANCELLED = 'CANCELLED'
+}
+
+export enum FulfilmentStatus {
+  PENDING = 'PENDING',
+  CONFIRMED = 'CONFIRMED',
+  PREPARING = 'PREPARING',
+  READY_FOR_PICKUP = 'READY_FOR_PICKUP',
+  PICKED_UP = 'PICKED_UP',
+  OUT_FOR_DELIVERY = 'OUT_FOR_DELIVERY',
+  DELIVERED = 'DELIVERED',
+  CANCELLED = 'CANCELLED'
+}
+
+export enum AssignmentStatus {
+  ASSIGNED = 'ASSIGNED',
+  PICKED_UP = 'PICKED_UP',
+  IN_TRANSIT = 'IN_TRANSIT',
+  DELIVERED = 'DELIVERED',
+  FAILED = 'FAILED'
+}
+
+export enum PaymentMethod {
+  COD = 'COD',
+  WALLET = 'WALLET',
+  CARD = 'CARD',
+  BANK_TRANSFER = 'BANK_TRANSFER'
+}
+
+export enum PaymentStatus {
+  PENDING = 'PENDING',
+  COLLECTED = 'COLLECTED',
+  SETTLED = 'SETTLED',
+  REFUNDED = 'REFUNDED',
+  FAILED = 'FAILED'
+}
+
+export enum CommissionStatus {
+  PENDING = 'PENDING',
+  SETTLED = 'SETTLED'
+}
+
+export enum DeliveryFeeStatus {
+  PENDING = 'PENDING',
+  PAID = 'PAID'
+}
+
+export enum DiscountType {
+  PERCENT = 'PERCENT',
+  FIXED_PKR = 'FIXED_PKR'
+}
+
+export enum TicketType {
+  GENERAL_CONTACT = 'GENERAL_CONTACT',
+  ORDER_COMPLAINT = 'ORDER_COMPLAINT',
+  MERCHANT_ISSUE = 'MERCHANT_ISSUE',
+  RIDER_ISSUE = 'RIDER_ISSUE'
+}
+
+export enum TicketStatus {
+  OPEN = 'OPEN',
+  IN_REVIEW = 'IN_REVIEW',
+  RESOLVED = 'RESOLVED',
+  CLOSED = 'CLOSED'
+}

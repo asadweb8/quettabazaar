@@ -1,0 +1,34 @@
+{
+  "name": "quettabazaar",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "npm -w server run dev",
+    "dev:customer": "npm -w apps/customer-web run dev",
+    "dev:admin": "npm -w apps/admin-dashboard run dev",
+    "build:server": "npm -w server run build",
+    "typecheck:frontend": "tsc --noEmit -p tsconfig.frontend.json",
+    "db:migrate": "npm -w server run db:migrate",
+    "db:seed": "npm -w server run db:seed",
+    "db:studio": "npm -w server run db:studio"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "lucide-react": "^1.77.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@types/qrcode": "^1.5.6",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
